@@ -4,4 +4,7 @@
 
 ##Articles outlining the challenges
 
+* Victoria Transport Policy Institute paper about predicted difficulties: [here]
+(http://www.vtpi.org/avip.pdf)
+
 ##Articles outlining the solutions or implementations
