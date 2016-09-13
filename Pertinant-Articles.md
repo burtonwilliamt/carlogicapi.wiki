@@ -8,3 +8,5 @@
 (http://www.vtpi.org/avip.pdf)
 
 ##Articles outlining the solutions or implementations
+
+* Ohio State University project on mixed-traffic automated driving: [here] (http://citr.osu.edu/Projects/CPS2009/)
