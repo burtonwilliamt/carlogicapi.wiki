@@ -1,9 +1,9 @@
-**[Home](wiki/)**
+**[Home](https://github.com/burtonwilliamt/carlogicapi/wiki)**
 
 **[Sim Comparison](https://github.com/burtonwilliamt/carlogicapi/wiki/Comparison-of-Sims)**
 
-**[Design](wiki/Design)**
+**[Design](https://github.com/burtonwilliamt/carlogicapi/wiki/Design)**
 
-**[Pertinent Articles](wiki/Pertinent-Articles)**
+**[Pertinent Articles](https://github.com/burtonwilliamt/carlogicapi/wiki/Pertinent-Articles)**
 
-**[Tutorials](wiki/Tutorials)**
+**[Tutorials](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials)**
