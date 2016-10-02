@@ -1,4 +1,4 @@
-## High Level
+## High Level Design
 
 The Car Logic API known as the API will be the main part of a three part system. The other two are the communication layer and
 the car layer.
