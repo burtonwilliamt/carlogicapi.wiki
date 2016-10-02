@@ -4,6 +4,6 @@
 
 **[Design](wiki/Design)**
 
-**[Pertinent Articles](wiki/Pertinant-Articles)**
+**[Pertinent Articles](wiki/Pertinent-Articles)**
 
 **[Tutorials](wiki/Tutorials)**
