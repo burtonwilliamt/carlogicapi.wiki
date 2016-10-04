@@ -10,3 +10,4 @@
 ##Articles outlining the solutions or implementations
 
 * Ohio State University project on mixed-traffic automated driving: [here] (http://citr.osu.edu/Projects/CPS2009/)
+* Old presentation about Veins: [here](http://www.grc.upv.es/docencia/rwm/DOCS/VANETSimulations) 
