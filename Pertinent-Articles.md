@@ -11,3 +11,5 @@
 
 * Ohio State University project on mixed-traffic automated driving: [here] (http://citr.osu.edu/Projects/CPS2009/)
 * Old presentation about Veins: [here](http://www.grc.upv.es/docencia/rwm/DOCS/VANETSimulations) 
+* Dissertation about integrating traffic simulator and robotics simulator: [here](http://www.sumo.dlr.de/pdf/mieec1.pdf)
+* Whitepaper about platooning autonomous cars in SUMO: [here](http://home.isr.uc.pt/~pedro/0552.pdf)
