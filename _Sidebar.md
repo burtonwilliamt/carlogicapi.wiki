@@ -7,3 +7,4 @@
 **[Pertinent Articles](https://github.com/burtonwilliamt/carlogicapi/wiki/Pertinent-Articles)**
 
 **[Tutorials](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials)**
+  [Hello-Sumo](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials#basic-sumo-run-through)
