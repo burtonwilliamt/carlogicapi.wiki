@@ -8,7 +8,7 @@
   * [Sumo Wiki](http://sumo.dlr.de/wiki/Main_Page)
   * [Veins](http://veins.car2x.org)
   * [TraCI Python](http://www.sumo.dlr.de/daily/pydoc/traci.html)
-  * [TraCI Wiki](http://sumo.dlr.de/wiki/TraCI/Change_Vehicle_State#move_to_XY_.280xb4.29)
+  * [TraCI Sumo Wiki](http://sumo.dlr.de/wiki/TraCI/Change_Vehicle_State#move_to_XY_.280xb4.29)
 
 **Research**
   * [Sim Comparison](https://github.com/burtonwilliamt/carlogicapi/wiki/Comparison-of-Sims)
