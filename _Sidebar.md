@@ -1,8 +1,8 @@
 **[Home](https://github.com/burtonwilliamt/carlogicapi/wiki)**
 
 **[Tutorials](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials)**
-  * [Hello-Sumo](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials#basic-sumo-run-through)
-  * [Veins](https://github.com/burtonwilliamt/carlogicapi/blob/master/tutorials/VeinsTutorial/README.md)
+  * [Hello-Sumo](https://github.com/burtonwilliamt/carlogicapi/tree/master/tutorials/Hello-Sumo)
+  * [Veins](https://github.com/burtonwilliamt/carlogicapi/blob/master/tutorials/VeinsTutorial)
 
 **External Links**
   * [Sumo Wiki](http://sumo.dlr.de/wiki/Main_Page)
