@@ -7,6 +7,7 @@
 **External Links**
   * [Sumo Wiki](http://sumo.dlr.de/wiki/Main_Page)
   * [Veins](http://veins.car2x.org)
+  * [TraCI](http://www.sumo.dlr.de/daily/pydoc/traci.html)
 
 **Research**
   * [Sim Comparison](https://github.com/burtonwilliamt/carlogicapi/wiki/Comparison-of-Sims)
