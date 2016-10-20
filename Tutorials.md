@@ -1,6 +1,5 @@
-#Tutorials
 
-Many of the tutorials on the websites are either A) confusing, or B) too in-depth, or C) nonexistent. Read below to see what we thought we could do better on.
+Many of the tutorials online are either A) confusing, or B) too in-depth, or C) nonexistent. Read below to see what we thought we could do better on.
 
 
 ##Sumo
