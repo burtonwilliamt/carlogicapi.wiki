@@ -12,4 +12,4 @@ OMNet++ has great documentation [here](https://omnetpp.org/doc/omnetpp/manual/).
 
 ##Veins
 
-The Veins example doesn't include any documentation or many comments. So we made a simplified example with some [documentation](https://github.com/burtonwilliamt/carlogicapi/blob/master/tutorials/VeinsTutorial/README.md). 
+The Veins example doesn't include any documentation or many comments. So we made a simplified example with some [documentation](https://github.com/burtonwilliamt/carlogicapi/blob/master/tutorials/VeinsTutorial). 
