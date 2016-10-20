@@ -79,6 +79,4 @@ To make sure everything is working, `cd ~/src/veins-4.4/examples/veins/` and run
 ```
 sumo_gui -c erlang.sumo.cfg
 ```
-Now that SUMO is verified, we can test the whole thing by running the Veins example. In the OMNeT++
-
-TODO finish
+Now that SUMO is verified, we can test the whole thing by running the Veins example. In the OMNeT++ IDE open up `veins/examples/veins` in the project explorer. Right click on the `omnetpp.ini` file and *Run As > OMNeT++ Simulation*. This should start a window that when played will simulate some cars communicating. For more information see our [tutorials](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials).
