@@ -1,5 +1,8 @@
 **[Home](https://github.com/burtonwilliamt/carlogicapi/wiki)**
 
+**Installation**
+  * [Linux](https://github.com/burtonwilliamt/carlogicapi/wiki/Linux-Installation)
+
 **[Tutorials](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials)**
   * [Hello-Sumo](https://github.com/burtonwilliamt/carlogicapi/tree/master/tutorials/Hello-Sumo)
   * [Veins](https://github.com/burtonwilliamt/carlogicapi/blob/master/tutorials/VeinsTutorial)
