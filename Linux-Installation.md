@@ -39,8 +39,8 @@ Now run `sumo --version` to check that it installed properly. You should have Ve
 
 ## OMNeT++
 
-Again, check out the great [OMNeT++ Install Guide](https://omnetpp.org/doc/omnetpp/InstallGuide.pdf) for more thorough documentation. A synopsys is provided here. Everyone will need to install OMNeT++ from source.
-First, [download the latest version](https://omnetpp.org/omnetpp). I saved it in `~/src` Then, unpack it with:
+Again, check out the great [OMNeT++ Install Guide](https://omnetpp.org/doc/omnetpp/InstallGuide.pdf) for more thorough documentation. A synopsis is provided here. Everyone will need to install OMNeT++ from source.
+First, [download the latest version](https://omnetpp.org/omnetpp). I saved it in `~/src`. Then, unpack it with:
 ```
 tar xvfz omnetpp-X.X-src.tgz
 ```
@@ -54,7 +54,7 @@ export PATH=$PATH:/$HOME/src/omnetpp-4.6/bin/
 ```
 Now reload your terminal or `source ~/.bashrc`.
 
-Next is to compile the source code. in that unpacked directory run these commands:
+Next is to compile the source code. Run these commands in that unpacked directory:
 ```
 ./configure
 make
