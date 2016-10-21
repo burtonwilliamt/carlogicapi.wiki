@@ -19,7 +19,7 @@ Follow the default installation procedure for Python and Microsoft Visual C++ 20
 
 For simplicity, this tutorial will use ```C:\Users\user\src``` as the "root" directory. In there you will place all the files needed to run the default tutorial.
 
-###OMNeT++{
+###OMNeT++
 Unpack the OMNeT++ 5.0 for Windows as ```C:\Users\user\src\omnetpp-5.0```
 
 This should give you a script at ```C:\Users\user\src\omnetpp-4.6\mingwenv.cmd``` which is a [MinGW](http://www.mingw.org/) command line window which basically simulates a Linux environment. Open ```mingwenv.cmd```. 
@@ -35,17 +35,15 @@ make
 ```
 
 If everything went as intended, ```C:\Users\user\src\omnetpp-5.0\bin\omnetpp``` should have been built.
-###}
 
-###SUMO{
+###SUMO
 
 Unpack the SUMO binaries as ```C:\Users\user\src\sumo-0.25.0``` taking note that the ```sumo.exe``` executable is located at ```C:\Users\user\src\sumo-0.25.0\bin\sumo.exe```. If you must or wish to build SUMO from source, documentation can be found [here](http://sumo.dlr.de/wiki/Installing/Windows_Build).
-###}
 
-###Veins{
+###Veins
 
 This one is an easy one. Just unpack Viens as ```C:\Users\user\src\veins-4.4```. 
-###}
+
 
 ##Making Everything Come Together
 
