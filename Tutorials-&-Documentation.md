@@ -1,7 +1,8 @@
 
-Many of the tutorials online are either A) confusing, or B) too in-depth, or C) nonexistent. Read below to see what we thought we could do better on.
+We've consolidated the documentation and tutorials for the simulators that we are using for our project on this page. Many of the tutorials online are either A) confusing, or B) too in-depth, or C) nonexistent. Read below to see what we thought we could do better on.
 
 ## Installation
+Here are some more complete install guides for Veins and it's dependencies, SUMO and OMNeT++. 
 * [Linux](https://github.com/burtonwilliamt/carlogicapi/wiki/Linux-Installation)
 * [Windows](https://github.com/burtonwilliamt/carlogicapi/wiki/Windows-10-Installation)
 
