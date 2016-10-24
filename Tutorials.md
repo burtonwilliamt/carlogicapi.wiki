@@ -1,6 +1,9 @@
 
 Many of the tutorials online are either A) confusing, or B) too in-depth, or C) nonexistent. Read below to see what we thought we could do better on.
 
+## Installation
+* Linux (https://github.com/burtonwilliamt/carlogicapi/wiki/Linux-Installation)
+* Windows (https://github.com/burtonwilliamt/carlogicapi/wiki/Windows-10-Installation)
 
 ##Sumo
 
