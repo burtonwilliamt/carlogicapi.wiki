@@ -1,8 +1,9 @@
 **[Home](https://github.com/burtonwilliamt/carlogicapi/wiki)**
 
 **Installation**
-  * [Linux](https://github.com/burtonwilliamt/carlogicapi/wiki/Linux-Installation)
   * [Windows](https://github.com/burtonwilliamt/carlogicapi/wiki/Windows-10-Installation)
+  * [Mac](https://github.com/burtonwilliamt/carlogicapi/wiki/Mac-Installation)
+  * [Linux](https://github.com/burtonwilliamt/carlogicapi/wiki/Linux-Installation)
 
 **[Tutorials & Documentation](https://github.com/burtonwilliamt/carlogicapi/wiki/Tutorials-&-Documentation)**
   * [Hello-Sumo](https://github.com/burtonwilliamt/carlogicapi/tree/master/tutorials/Hello-Sumo)
